@@ -1,2 +1,6 @@
-# Hardware
+# Computing
+
+# Display
+
+# Power
 
