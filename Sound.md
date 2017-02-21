@@ -1,0 +1,1 @@
+The Starfield use the Kinect sensors to detect sound in and nearby the space. The primary use for this input is to detect nearby music and respond to it while filtering out other noises. But, it also allows other inputs, like creating waves emanating from loud noises in the space.
