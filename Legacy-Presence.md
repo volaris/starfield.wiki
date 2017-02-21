@@ -1,0 +1,1 @@
+The first version of presence detection used 5 IR cameras to detect the heat that people give off. It combined the data from the cameras and created a 2D heatmap grid of the Starfield. This data is still provided by the presence API for compatibility, but it is generated from the Kinect people tracking.
