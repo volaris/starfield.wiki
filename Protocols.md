@@ -8,3 +8,9 @@ This is the pixel layout in the OPC stream:
 
 # Remote Kinect Controllers -> Control Server
 The protocol the remote Kinect control computers use to send Kinect data to the control server is not yet defined.
+
+# Display Drivers -> Fadecandy
+After the display drivers receive the pixel data from the OPC stream, they send it to the attached Fadecandy over a USB data protocol.
+
+# Fadecandy -> WS2812B
+The protocol the Fadecandy uses to drive the [WS2812B](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf) LEDs is a one wire serial protocol.
