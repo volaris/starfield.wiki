@@ -1,0 +1,1 @@
+This controller uses a JSON file like the [[Basic Configurable]] controller, but instead of randomly switching algorithms, it will intelligently switch between algorithms using input from all of the [[Interaction]] inputs to decide what kind of algorithm to display.
