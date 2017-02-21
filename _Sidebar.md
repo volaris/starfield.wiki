@@ -15,6 +15,7 @@
     * [[Display Algorithms]]
     * [[Display]]
     * [[Tools]]
+    * [[Network]]
   * [[Hardware]]
     * [[Computers]]
     * [[Strands]]
