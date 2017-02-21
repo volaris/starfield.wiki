@@ -1,0 +1,1 @@
+The Starfield uses 4 Kinect V2 sensors to track people. Each sensor can track 6 people, leading to a maximum of 24 people tracked in the Starfield.
