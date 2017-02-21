@@ -1,4 +1,5 @@
 # Remote Controller <-> Control Server
+This is not yet fully implemented.  
 The [Open Sound Control](http://opensoundcontrol.org/) Protocol is used to configure the control server. The configuration of the server and currently running and available animations can be enumerated using the [OSC Query](https://github.com/mrRay/OSCQueryProposal) protocol.
 
 # Control Server -> Display Drivers
