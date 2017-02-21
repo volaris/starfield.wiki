@@ -14,6 +14,7 @@
       * [[Sound]]
     * [[Display Algorithms]]
     * [[Display]]
+    * [[Tools]]
   * [[Hardware]]
     * [[Computers]]
     * [[Strands]]
