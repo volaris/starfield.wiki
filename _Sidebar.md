@@ -3,7 +3,7 @@
     * [API Documentation](http://volaris.github.io/starfield)
     * [[Coordinate Systems]]
   * [[Software]]
-    * [[Control Server]]
+    * [[Controllers]]
     * [[Interaction]]
     * [[Display Algorithms]]
     * [[Display]]
