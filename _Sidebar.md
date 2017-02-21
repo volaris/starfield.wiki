@@ -1,7 +1,7 @@
 * [[Home]]
   * [[Getting Started]]
     * [API Documentation](http://volaris.github.io/starfield)
-    * [Coordinate Systems]
+    * [[Coordinate Systems]]
   * [[Software]]
     * [[Control Server]]
     * [[Interaction]]
